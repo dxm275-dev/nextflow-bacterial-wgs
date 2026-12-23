@@ -1,0 +1,9 @@
+Exit status	Common meaning
+0	Successful execution
+1	General failure
+2	Incorrect usage or syntax error
+126	Command found but cannot execute
+127	Command not found
+137	Process killed by SIGKILL
+139	Segmentation fault
+143	Process terminated by SIGTERM

@@ -1,0 +1,12 @@
+# Nextflow execution files
+.nextflow/
+.nextflow.log*
+work/
+
+# Generated results
+results/
+
+# Vim temporary files
+*.swp
+*.swo
+*~

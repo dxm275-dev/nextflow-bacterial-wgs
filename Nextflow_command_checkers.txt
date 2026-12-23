@@ -1,0 +1,8 @@
+#See the Nextflow command Run:
+#cat work/First_2_Hash_characters/thirty_hash_characters/.command.sh
+
+#See the Nextflow command error file:
+#cat work/First_2_Hash_characters/thirty_hash_characters/.command.err
+
+#See the Nextflow exit code:
+#cat work/3e/cda09aa72fa42a4e83a1d97f079db6/.exitcode
